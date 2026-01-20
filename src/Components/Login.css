@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Main Card */
+  .container {
+    width: 380px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .text {
+    font-size: 28px;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .underline {
+    width: 50px;
+    height: 4px;
+    background: #667eea;
+    margin: 8px auto 0;
+    border-radius: 2px;
+  }
+  
+  /* Inputs */
+  .inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  
+  .input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px 12px;
+    transition: 0.3s;
+  }
+  
+  .input img {
+    width: 20px;
+    margin-right: 10px;
+  }
+  
+  .input input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+  }
+  
+  .input:focus-within {
+    border-color: #667eea;
+  }
+  
+  /* Forgot Password */
+  .lost-password {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #555;
+    text-align: right;
+  }
+  
+  .lost-password span {
+    color: #667eea;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  
+  /* Buttons */
+  .submit-container {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+  }
+  
+  .submit {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .submit:hover {
+    background: #5563c1;
+  }
+  
+  .submit.gray {
+    background: #e0e0e0;
+    color: #333;
+  }
+  
+  .submit.gray:hover {
+    background: #cfcfcf;
+  }
+  
+  .success {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  .error {
+    color: red;
+    font-size: 12px;
+    margin: 4px 0 8px;
+  }
+  
+  .toggle-password {
+    width: 20px;
+    cursor: pointer;
+  }
+  
